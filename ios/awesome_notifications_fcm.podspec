@@ -17,7 +17,7 @@ Complement of Awesome Notifications to allow firebase with all awesome resources
   s.dependency 'Flutter'
   s.dependency 'awesome_notifications'
   s.dependency 'IosAwnCore', '~> 0.10.0'
-  s.dependency 'IosAwnFcmCore', '~> 0.11.0'
+  s.dependency 'IosAwnFcmCore', '~> 0.12.1'
   s.dependency 'FirebaseCore', '~> 12.0'
   s.dependency 'Firebase/Messaging', '~> 12.6'
   
